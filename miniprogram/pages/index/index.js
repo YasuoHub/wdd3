@@ -192,7 +192,7 @@ Page({
       wx.showLoading({ title: '签到中...' })
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-sign-in',
+        name: 'bmk-sign-in',
         data: {}
       })
 
@@ -297,7 +297,7 @@ Page({
       }
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-get-needs',
+        name: 'bmk-get-needs',
         data: requestData
       })
 

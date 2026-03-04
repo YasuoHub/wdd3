@@ -106,7 +106,7 @@ Page({
       const statusFilter = FILTER_MAP[currentFilter].status
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-get-needs',
+        name: 'bmk-get-needs',
         data: {
           action: 'getMyNeeds',
           status: statusFilter,
@@ -246,7 +246,7 @@ Page({
       wx.showLoading({ title: '处理中...' })
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-settlement',
+        name: 'bmk-settlement',
         data: {
           action: 'cancelTask',
           needId: id
@@ -313,7 +313,7 @@ Page({
       wx.showLoading({ title: '处理中...' })
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-settlement',
+        name: 'bmk-settlement',
         data: {
           action: 'completeTask',
           needId: id

@@ -1,18 +1,18 @@
-<!-- 首页 - 问当地 -->
+<!-- 首页 - 帮忙看 -->
 <view class="container">
 
   <!-- 顶部导航 -->
   <view class="header">
     <view class="brand">
       <view class="brand-icon">🌿</view>
-      <text class="brand-text">问当地</text>
+      <text class="brand-text">帮忙看</text>
     </view>
   </view>
 
   <!-- 未登录提示卡片 -->
   <view wx:if="{{!isLoggedIn}}" class="login-card">
     <view class="login-illustration">🗺️</view>
-    <view class="login-title">欢迎来到问当地</view>
+    <view class="login-title">欢迎来到帮忙看</view>
     <view class="login-subtitle">登录后即可发布求助或帮助他人</view>
     <button class="login-btn" bindtap="handleLogin">
       <text class="wechat-icon">💬</text>

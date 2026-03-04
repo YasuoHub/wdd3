@@ -177,7 +177,7 @@ Page({
       const afterTime = messages[messages.length - 1].create_time
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-chat',
+        name: 'bmk-chat',
         data: {
           action: 'getMessages',
           needId: currentNeedId,
@@ -270,7 +270,7 @@ Page({
       }
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-chat',
+        name: 'bmk-chat',
         data: {
           action: 'getTaskInfo',
           needId: needId
@@ -363,7 +363,7 @@ Page({
       }
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-chat',
+        name: 'bmk-chat',
         data: {
           action: 'getMessages',
           needId: currentNeedId,
@@ -545,7 +545,7 @@ Page({
     let diagnosticMatchCount = -1 // -1 表示未执行诊断
     if (this.data.messages.length === 0) {
       try {
-        const diagnosticRes = await db.collection('wdd-messages')
+        const diagnosticRes = await db.collection('bmk-messages')
           .where({ need_id: String(needId) })
           .limit(1)
           .get()
@@ -556,7 +556,7 @@ Page({
     }
 
     try {
-      const listener = db.collection('wdd-messages')
+      const listener = db.collection('bmk-messages')
         .where({
           need_id: String(needId)
         })
@@ -770,7 +770,7 @@ Page({
 
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-chat',
+        name: 'bmk-chat',
         data: {
           action: 'sendMessage',
           needId: currentNeedId,
@@ -894,7 +894,7 @@ Page({
 
       // 发送图片消息（带上原始尺寸）
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-chat',
+        name: 'bmk-chat',
         data: {
           action: 'sendMessage',
           needId: currentNeedId,
@@ -1015,7 +1015,7 @@ Page({
 
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-settlement',
+        name: 'bmk-settlement',
         data: {
           action: 'completeTask',
           needId: currentNeedId

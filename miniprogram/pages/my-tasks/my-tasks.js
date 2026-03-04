@@ -108,7 +108,7 @@ Page({
       const statusFilter = FILTER_MAP[currentFilter].status
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-get-needs',
+        name: 'bmk-get-needs',
         data: {
           action: 'getMyTasks',
           status: statusFilter,

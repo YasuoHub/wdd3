@@ -29,7 +29,8 @@
     "ignore": [],
     "include": []
   },
-  "appid": "wx37902a802fff342d",
+  "appid": "wx476bf578938aaeec",
   "editorSetting": {},
-  "libVersion": "3.14.3"
+  "libVersion": "3.14.3",
+  "cloudfunctionRoot": "cloudfunctions/"
 }

@@ -35,7 +35,7 @@ Page({
 
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-get-needs',
+        name: 'bmk-get-needs',
         data: {
           action: 'getRatingDetail',
           needId: this.data.needId,

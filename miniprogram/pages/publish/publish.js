@@ -412,7 +412,7 @@ Page({
       }
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-publish',
+        name: 'bmk-publish',
         data: {
           location: {
             name: locationName,

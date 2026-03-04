@@ -132,7 +132,7 @@ Page({
 
       // 调用云函数获取真实数据
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-get-needs',
+        name: 'bmk-get-needs',
         data: requestData
       })
 
@@ -337,7 +337,7 @@ Page({
 
       // 调用云函数
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-take-need',
+        name: 'bmk-take-need',
         data: { needId }
       })
 

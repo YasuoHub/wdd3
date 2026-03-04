@@ -17,7 +17,7 @@ App({
   onLaunch() {
     // 初始化云开发
     wx.cloud.init({
-      env: 'wdd-2grpiy1r6f9f4cf2',
+      env: 'cloudbase-9gujnsf61c7103b7',
       traceUser: true
     })
 
@@ -107,7 +107,7 @@ App({
       const inviterId = wx.getStorageSync('pendingInviterId')
 
       wx.cloud.callFunction({
-        name: 'wdd-login',
+        name: 'bmk-login',
         data: {
           nickname: userProfile.nickName,
           avatar: userProfile.avatarUrl,
@@ -209,7 +209,7 @@ App({
 
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-notify',
+        name: 'bmk-notify',
         data: { action: 'getUnreadCount' }
       })
 
@@ -249,7 +249,7 @@ App({
     try {
       console.log('启动全局消息监听, 用户ID:', userInfo._id)
 
-      const watcher = db.collection('wdd-messages')
+      const watcher = db.collection('bmk-messages')
         .where({
           receiver_id: userInfo._id,
           is_read: false

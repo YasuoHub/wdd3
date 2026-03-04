@@ -114,11 +114,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 | 项目 | 值 |
 |------|-----|
-| 小程序 AppID | wx37902a802fff342d |
-| 云环境 ID | wdd-2grpiy1r6f9f4cf2 |
-| 腾讯地图 APIKey | LTXBZ-6QBEW-T7CRL-YCDUQ-WHXFK-GSFRJ |
-| 云函数前缀 | `wdd-` |
-| 数据库集合前缀 | `wdd-` |
+| 小程序 AppID | wx476bf578938aaeec |
+| 云环境 ID | cloudbase-9gujnsf61c7103b7 |
+| 腾讯地图 APIKey | WE3BZ-JFNKN-QAVF2-S32FS-AELOF-EZBYH |
+| 云函数前缀 | `bmk-` |
+| 数据库集合前缀 | `bmk-` |
 
 ## 目录结构规划
 
@@ -139,26 +139,26 @@ brainstorm/
 │   ├── utils/            # 工具函数
 │   └── app.js/app.json/app.wxss # 小程序配置
 ├── cloudfunctions/       # 云函数
-│   ├── wdd-login/        # 登录
-│   ├── wdd-publish/      # 发布求助
-│   ├── wdd-match/        # 任务匹配
-│   ├── wdd-take/         # 接单
-│   ├── wdd-chat/         # 聊天消息
-│   ├── wdd-settlement/   # 积分结算
-│   ├── wdd-points/       # 积分操作
-│   └── wdd-notify/       # 消息通知
+│   ├── bmk-login/        # 登录
+│   ├── bmk-publish/      # 发布求助
+│   ├── bmk-match/        # 任务匹配
+│   ├── bmk-take/         # 接单
+│   ├── bmk-chat/         # 聊天消息
+│   ├── bmk-settlement/   # 积分结算
+│   ├── bmk-points/       # 积分操作
+│   └── bmk-notify/       # 消息通知
 └── docs/                 # 需求文档（当前目录下的txt文件）
 ```
 
 ## 数据库集合
 
-- `wdd-users` - 用户基础信息
-- `wdd-needs` - 求助任务
-- `wdd-need-takers` - 任务接单记录
-- `wdd-messages` - 聊天记录
-- `wdd-point-records` - 积分流水
-- `wdd-sign-in-records` - 签到记录
-- `wdd-notifications` - 系统通知
+- `bmk-users` - 用户基础信息
+- `bmk-needs` - 求助任务
+- `bmk-need-takers` - 任务接单记录
+- `bmk-messages` - 聊天记录
+- `bmk-point-records` - 积分流水
+- `bmk-sign-in-records` - 签到记录
+- `bmk-notifications` - 系统通知
 
 ## 身份标识规范
 
@@ -184,8 +184,8 @@ brainstorm/
 
 # 云函数本地调试
 # 在微信开发者工具中：
-# 1. 右键 cloudfunctions/wdd-xxx → 创建并部署：云端安装依赖
-# 2. 右键 cloudfunctions/wdd-xxx → 开启本地调试
+# 1. 右键 cloudfunctions/bmk-xxx → 创建并部署：云端安装依赖
+# 2. 右键 cloudfunctions/bmk-xxx → 开启本地调试
 ```
 
 ## 关键业务规则

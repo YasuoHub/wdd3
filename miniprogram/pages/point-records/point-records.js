@@ -63,7 +63,7 @@ Page({
 
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-get-point-records',
+        name: 'bmk-get-point-records',
         data: {
           page: isRefresh ? 1 : this.data.page,
           pageSize: this.data.pageSize
@@ -115,7 +115,7 @@ Page({
   async refreshPointsOnly() {
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-get-point-records',
+        name: 'bmk-get-point-records',
         data: {
           page: 1,
           pageSize: 1

@@ -142,7 +142,7 @@
 
   <!-- 底部信息 -->
   <view class="footer">
-    <text>问当地 v1.0.0</text>
+    <text>帮忙看 v1.0.0</text>
     <text style="margin-top: 8rpx; font-size: 22rpx;">成都起步，互帮互助</text>
   </view>
 </view>

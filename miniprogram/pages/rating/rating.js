@@ -52,7 +52,7 @@ Page({
       wx.showLoading({ title: '加载中...' })
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-chat',
+        name: 'bmk-chat',
         data: {
           action: 'getTaskInfo',
           needId: this.data.needId
@@ -168,7 +168,7 @@ Page({
       wx.showLoading({ title: '提交中...' })
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-settlement',
+        name: 'bmk-settlement',
         data: {
           action: 'submitRating',
           needId,

@@ -43,7 +43,7 @@ Page({
 
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-get-needs',
+        name: 'bmk-get-needs',
         data: {
           action: 'getNeedDetail',
           needId: this.data.needId
@@ -118,7 +118,7 @@ Page({
 
           try {
             const { result } = await wx.cloud.callFunction({
-              name: 'wdd-take-need',
+              name: 'bmk-take-need',
               data: {
                 needId: this.data.needId
               }
@@ -182,7 +182,7 @@ Page({
 
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-settlement',
+        name: 'bmk-settlement',
         data: {
           action: 'completeTask',
           needId: this.data.needId
@@ -240,7 +240,7 @@ Page({
 
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-settlement',
+        name: 'bmk-settlement',
         data: {
           action: 'cancelTask',
           needId: this.data.needId

@@ -1,0 +1,9 @@
+{
+  "name": "bmk-notify",
+  "version": "1.0.0",
+  "description": "帮忙看-消息通知云函数",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "latest"
+  }
+}

@@ -89,7 +89,7 @@ Page({
 
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-login',
+        name: 'bmk-login',
         data: {
           action: 'getHelperProfile'
         }
@@ -223,7 +223,7 @@ Page({
 
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-login',
+        name: 'bmk-login',
         data: {
           action: 'updateHelperProfile',
           helpWillingness,

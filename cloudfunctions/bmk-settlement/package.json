@@ -1,0 +1,9 @@
+{
+  "name": "bmk-settlement",
+  "version": "1.0.0",
+  "description": "帮忙看-任务结算云函数",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "latest"
+  }
+}

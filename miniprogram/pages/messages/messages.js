@@ -133,7 +133,7 @@ Page({
 
       // 调用云函数批量标记已读
       await wx.cloud.callFunction({
-        name: 'wdd-notify',
+        name: 'bmk-notify',
         data: {
           action: 'markAllAsRead'
         }
@@ -188,7 +188,7 @@ Page({
       }
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-notify',
+        name: 'bmk-notify',
         data: {
           action: 'getMessageList'
         }

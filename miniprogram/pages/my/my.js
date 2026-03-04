@@ -78,7 +78,7 @@ Page({
     // 注意：这里依赖本地存储的登录状态，如果用户已退出，不会调用
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-notify',
+        name: 'bmk-notify',
         data: {
           action: 'getUserInfo'
         }
@@ -109,7 +109,7 @@ Page({
     // 先从服务器获取真实的签到状态
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-sign-in',
+        name: 'bmk-sign-in',
         data: { action: 'check' }
       })
       if (result.code === 0) {
@@ -151,7 +151,7 @@ Page({
 
     try {
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-notify',
+        name: 'bmk-notify',
         data: {
           action: 'getTaskCounts'
         }
@@ -190,7 +190,7 @@ Page({
       wx.showLoading({ title: '签到中...' })
 
       const { result } = await wx.cloud.callFunction({
-        name: 'wdd-sign-in',
+        name: 'bmk-sign-in',
         data: {}
       })
 
@@ -303,7 +303,7 @@ Page({
   onShareAppMessage() {
     const userInfo = this.data.userInfo
     return {
-      title: `🙏 ${userInfo.nickname || '有人'}邀请你加入问当地，双方各得50积分！`,
+      title: `🙏 ${userInfo.nickname || '有人'}邀请你加入帮忙看，双方各得50积分！`,
       path: `/pages/index/index?inviter=${userInfo._id}`,
       imageUrl: '/images/share-cover.png'
     }
@@ -312,8 +312,8 @@ Page({
   // 显示关于我们
   showAbout() {
     wx.showModal({
-      title: '关于问当地',
-      content: '问当地是一款基于地理位置的即时互帮互助小程序。\n\n无论你是想了解异地的实时天气、路况，还是确认某家店是否营业，都可以找当地的用户帮你确认。\n\n成都起步，互帮互助。',
+      title: '关于帮忙看',
+      content: '帮忙看是一款基于地理位置的即时互帮互助小程序。\n\n无论你是想了解异地的实时天气、路况，还是确认某家店是否营业，都可以找当地的用户帮你确认。\n\n成都起步，互帮互助。',
       showCancel: false
     })
   },

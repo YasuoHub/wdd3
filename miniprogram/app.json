@@ -21,7 +21,7 @@
   "window": {
     "backgroundTextStyle": "light",
     "navigationBarBackgroundColor": "#fff",
-    "navigationBarTitleText": "问当地",
+    "navigationBarTitleText": "帮忙看",
     "navigationBarTextStyle": "black"
   },
   "tabBar": {
